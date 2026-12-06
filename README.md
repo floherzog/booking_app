@@ -88,6 +88,9 @@ can be limited to venue types and given a name.
   its view. The Country then reads `Belgium (de)`.
 - If several templates fit the same venues, one is the **default**, used for
   bulk and scheduled runs. Drafting a single venue, you can pick another.
+- The preview in the template editor has its own **Create draft**: it drafts
+  to the venue shown, with the template as it is, even one that venue would
+  not usually get.
 
 ### 5. Writing to venues
 
