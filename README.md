@@ -84,8 +84,8 @@ can be limited to venue types and given a name.
   line from the list) and more. In German, `{{article}}` gets “in der
   Kulturfabrik” but “im Kulturzentrum” right.
 - A venue's **Country** decides the language, through **Settings ▸ Languages**.
-  To write one venue in another language, click the language at the bottom of
-  its view. The Country then reads `Belgium (de)`.
+  To write one venue in another language, pick it under **Email language**,
+  next to Country in its view. The Country then reads `Belgium (de)`.
 - If several templates fit the same venues, one is the **default**, used for
   bulk and scheduled runs. Drafting a single venue, you can pick another.
 - The preview in the template editor has its own **Create draft**: it drafts
