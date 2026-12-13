@@ -47,6 +47,9 @@ Venue, City, Country, Email, Contact, Last emailed, Follow Up Date and Note.
   between them at the top left.
 - **Import** opens a wizard. It replaces or adds to the table and matches your
   columns to Booking's. **+ New Venue** adds one by hand.
+- A list with columns Booking doesn't use gets asked about them once: keep,
+  delete or move each into one of Booking's columns (**Check columns…** in
+  Data & storage opens it again). Columns Booking needs are added on save.
 - Edits are staged. **Save** writes them, and first shows what changed.
 
 ### 2. Bands and rules
