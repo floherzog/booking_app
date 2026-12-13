@@ -57,6 +57,8 @@ Venue, City, Country, Email, Contact, Last emailed, Follow Up Date and Note.
 - **Settings ▸ Bands** lists your bands, their Dates on offer and which mail
   account each one sends from. **Venue types** (club, festival, …) can have
   rules of their own.
+- Every venue is offered its band's Dates. Only a venue that gets other dates
+  needs **Date exceptions** of its own; change a band's Dates and the rest follow.
 - Every venue gets a **status** from its dates and notes: *Send*, *Follow up*,
   *Never contacted*, *Waiting*, *On hold*, *Confirmed*, *Missing info*, and so
   on. The numbers behind it (how often to write, festival windows) are under
