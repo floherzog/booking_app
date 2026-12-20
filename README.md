@@ -106,6 +106,10 @@ can be limited to venue types and given a name.
   per venue. **At a time…** schedules the run, once or daily/weekly.
 - Each run updates **Last emailed** and the counts as staged edits for you to
   save.
+- You can close the window while mail goes out or a Save runs: the work carries
+  on, and a small banner at the top shows it until it's done.
+- In a venue's **Emails** list, a band in amber is one this venue has no line
+  for. A subject in red names none of your bands.
 
 ### 6. Small things that help
 
@@ -121,3 +125,11 @@ The same app runs in a browser, on your own web space, with the list on
 GitHub. In **Settings ▸ Advanced ▸ Sync with your web app**, the Mac app and
 the web app share rules, bands, templates and languages. Mail passwords stay
 on the Mac.
+
+**iPhone widget.** In **Settings ▸ Advanced ▸ Agents ▸ iPhone widget feed**,
+switch the feed on and copy its link into a Home Screen widget. The widget
+shows your drafts of the last 7 days, the Next batch and Action needed. Tapping
+an entry opens it in the web app: links ending in `#venue=…` open a venue,
+`#list=drafts`, `#list=nextBatch` or `#list=actionNeeded` open a list. Anyone
+with the link can read it (venue names, cities, bands and subjects only), so
+**New link** is there to shut out old copies.
