@@ -127,9 +127,11 @@ the web app share rules, bands, templates and languages. Mail passwords stay
 on the Mac.
 
 **iPhone widget.** In **Settings ▸ Advanced ▸ Agents ▸ iPhone widget feed**,
-switch the feed on and copy its link into a Home Screen widget. The widget
-shows your drafts of the last 7 days, the Next batch and Action needed. Tapping
-an entry opens it in the web app: links ending in `#venue=…` open a venue,
-`#list=drafts`, `#list=nextBatch` or `#list=actionNeeded` open a list. Anyone
-with the link can read it (venue names, cities, bands and subjects only), so
-**New link** is there to shut out old copies.
+switch the feed on and copy **Link for the widget** into a Home Screen widget.
+The widget shows your drafts of the last 7 days, the Next batch and Action
+needed. Tapping an entry opens it in the web app, which still asks for your
+access code: links ending in `#venue=…` open a venue, and `#list=drafts`,
+`#list=nextBatch` or `#list=actionNeeded` open a list. The widget's link has no
+key, so while the feed is on, anyone who knows it can read venue names, cities
+and bands (no subjects, no addresses, no text). Switch the feed off to close it.
+The **link with key** is for agents and scripts, and includes subjects.
