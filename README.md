@@ -59,6 +59,7 @@ Venue, City, Country, Email, Contact, Last emailed, Follow Up Date and Note.
   rules of their own.
 - Every venue is offered its band's Dates. Only a venue that gets other dates
   needs **Date exceptions** of its own; change a band's Dates and the rest follow.
+- Under **Countries**, click a country once for *only this*, twice for *not this*.
 - Every venue gets a **status** from its dates and notes: *Send*, *Follow up*,
   *Never contacted*, *Waiting*, *On hold*, *Confirmed*, *Missing info*, and so
   on. The numbers behind it (how often to write, festival windows) are under
@@ -82,7 +83,9 @@ replies) and SMTP server (sending), with an app-specific password. Booking then:
 ### 4. Templates
 
 **Settings ▸ Mail templates.** A template belongs to a band and a language. It
-can be limited to venue types and given a name.
+can be limited to venue types and genres and given a name. Click a type or genre
+once for *only this*, twice for *not this*; the closest match is used. The genres
+to choose from are under **Settings ▸ Genres**.
 
 - Placeholders fill themselves in per venue: `{{greeting}}` (“Liebe Anna”,
   “Dear Ben”), `{{venue}}`, `{{city}}`, `{{dates}}`, `{{text}}` (a personal
@@ -91,6 +94,8 @@ can be limited to venue types and given a name.
 - A venue's **Country** decides the language, through **Settings ▸ Languages**.
   To write one venue in another language, pick it under **Email language**,
   next to Country in its view. The Country then reads `Belgium (de)`.
+- **Leave out days with a confirmed gig** (Settings ▸ Mail templates) takes a
+  band's upcoming gigs out of the dates it offers.
 - If several templates fit the same venues, one is the **default**, used for
   bulk and scheduled runs. Drafting a single venue, you can pick another.
 - The preview in the template editor has its own **Create draft**: it drafts
@@ -104,6 +109,10 @@ can be limited to venue types and given a name.
 - **Many:** **Select** rows (click, shift-click or drag), or use a chip, then
   **✉ Email**. Choose drafts only, send now, or let the **Auto** column decide
   per venue. **At a time…** schedules the run, once or daily/weekly.
+- **Something to say only once:** under a venue's Outreach Text, switch on **Only
+  for the next email**. The permanent text is back after that email.
+- **Two venues, one address:** the venue view links them. A run writes to only one
+  of them; the other starts unticked, with the reason.
 - Each run updates **Last emailed** and the counts as staged edits for you to
   save.
 - You can close the window while mail goes out or a Save runs: the work carries
